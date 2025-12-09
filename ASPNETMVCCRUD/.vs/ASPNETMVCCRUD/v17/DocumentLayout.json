@@ -1,0 +1,246 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|e:\\smita\\coding practice for interview\\asp,net crud operation with entity franework\\aspnetmvccrud\\aspnetmvccrud\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|solutionrelative:aspnetmvccrud\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|e:\\smita\\coding practice for interview\\asp,net crud operation with entity franework\\aspnetmvccrud\\aspnetmvccrud\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|solutionrelative:aspnetmvccrud\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|e:\\smita\\coding practice for interview\\asp,net crud operation with entity franework\\aspnetmvccrud\\aspnetmvccrud\\data\\mvcdemodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|solutionrelative:aspnetmvccrud\\data\\mvcdemodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|e:\\smita\\coding practice for interview\\asp,net crud operation with entity franework\\aspnetmvccrud\\aspnetmvccrud\\models\\domain\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|solutionrelative:aspnetmvccrud\\models\\domain\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|e:\\smita\\coding practice for interview\\asp,net crud operation with entity franework\\aspnetmvccrud\\aspnetmvccrud\\migrations\\20230506145944_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|solutionrelative:aspnetmvccrud\\migrations\\20230506145944_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|e:\\smita\\coding practice for interview\\asp,net crud operation with entity franework\\aspnetmvccrud\\aspnetmvccrud\\models\\updateemployeeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|solutionrelative:aspnetmvccrud\\models\\updateemployeeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|e:\\smita\\coding practice for interview\\asp,net crud operation with entity franework\\aspnetmvccrud\\aspnetmvccrud\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|solutionrelative:aspnetmvccrud\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|e:\\smita\\coding practice for interview\\asp,net crud operation with entity franework\\aspnetmvccrud\\aspnetmvccrud\\models\\addemployeeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|solutionrelative:aspnetmvccrud\\models\\addemployeeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|e:\\smita\\coding practice for interview\\asp,net crud operation with entity franework\\aspnetmvccrud\\aspnetmvccrud\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|solutionrelative:aspnetmvccrud\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|e:\\smita\\coding practice for interview\\asp,net crud operation with entity franework\\aspnetmvccrud\\aspnetmvccrud\\migrations\\mvcdemodbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|solutionrelative:aspnetmvccrud\\migrations\\mvcdemodbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|e:\\smita\\coding practice for interview\\asp,net crud operation with entity franework\\aspnetmvccrud\\aspnetmvccrud\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|solutionrelative:aspnetmvccrud\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|e:\\smita\\coding practice for interview\\asp,net crud operation with entity franework\\aspnetmvccrud\\aspnetmvccrud\\views\\employees\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|solutionrelative:aspnetmvccrud\\views\\employees\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|e:\\smita\\coding practice for interview\\asp,net crud operation with entity franework\\aspnetmvccrud\\aspnetmvccrud\\views\\employees\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|solutionrelative:aspnetmvccrud\\views\\employees\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|e:\\smita\\coding practice for interview\\asp,net crud operation with entity franework\\aspnetmvccrud\\aspnetmvccrud\\views\\employees\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{824C3D57-F29D-4ECD-9F35-BE9AA8A74A97}|ASPNETMVCCRUD\\ASPNETMVCCRUD.csproj|solutionrelative:aspnetmvccrud\\views\\employees\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\Models\\Domain\\Employee.cs",
+              "RelativeDocumentMoniker": "ASPNETMVCCRUD\\Models\\Domain\\Employee.cs",
+              "ToolTip": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\Models\\Domain\\Employee.cs",
+              "RelativeToolTip": "ASPNETMVCCRUD\\Models\\Domain\\Employee.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:07:07.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\Program.cs",
+              "RelativeDocumentMoniker": "ASPNETMVCCRUD\\Program.cs",
+              "ToolTip": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\Program.cs",
+              "RelativeToolTip": "ASPNETMVCCRUD\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:07:08.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MVCDemoDBContext.cs",
+              "DocumentMoniker": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\Data\\MVCDemoDBContext.cs",
+              "RelativeDocumentMoniker": "ASPNETMVCCRUD\\Data\\MVCDemoDBContext.cs",
+              "ToolTip": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\Data\\MVCDemoDBContext.cs",
+              "RelativeToolTip": "ASPNETMVCCRUD\\Data\\MVCDemoDBContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:07:08.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20230506145944_InitialMigration.cs",
+              "DocumentMoniker": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\Migrations\\20230506145944_InitialMigration.cs",
+              "RelativeDocumentMoniker": "ASPNETMVCCRUD\\Migrations\\20230506145944_InitialMigration.cs",
+              "ToolTip": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\Migrations\\20230506145944_InitialMigration.cs",
+              "RelativeToolTip": "ASPNETMVCCRUD\\Migrations\\20230506145944_InitialMigration.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:07:08.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "ASPNETMVCCRUD\\Controllers\\EmployeesController.cs",
+              "ToolTip": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "ASPNETMVCCRUD\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwBQAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:07:08.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UpdateEmployeeViewModel.cs",
+              "DocumentMoniker": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\Models\\UpdateEmployeeViewModel.cs",
+              "RelativeDocumentMoniker": "ASPNETMVCCRUD\\Models\\UpdateEmployeeViewModel.cs",
+              "ToolTip": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\Models\\UpdateEmployeeViewModel.cs",
+              "RelativeToolTip": "ASPNETMVCCRUD\\Models\\UpdateEmployeeViewModel.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAQAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:07:08.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\Views\\Employees\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ASPNETMVCCRUD\\Views\\Employees\\Edit.cshtml",
+              "ToolTip": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\Views\\Employees\\Edit.cshtml",
+              "RelativeToolTip": "ASPNETMVCCRUD\\Views\\Employees\\Edit.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T15:07:08.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\appsettings.json",
+              "RelativeDocumentMoniker": "ASPNETMVCCRUD\\appsettings.json",
+              "ToolTip": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\appsettings.json",
+              "RelativeToolTip": "ASPNETMVCCRUD\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-09T15:07:08.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "ASPNETMVCCRUD\\Models\\ErrorViewModel.cs",
+              "ToolTip": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "ASPNETMVCCRUD\\Models\\ErrorViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:07:08.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddEmployeeViewModel.cs",
+              "DocumentMoniker": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\Models\\AddEmployeeViewModel.cs",
+              "RelativeDocumentMoniker": "ASPNETMVCCRUD\\Models\\AddEmployeeViewModel.cs",
+              "ToolTip": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\Models\\AddEmployeeViewModel.cs",
+              "RelativeToolTip": "ASPNETMVCCRUD\\Models\\AddEmployeeViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:07:08.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MVCDemoDBContextModelSnapshot.cs",
+              "DocumentMoniker": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\Migrations\\MVCDemoDBContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "ASPNETMVCCRUD\\Migrations\\MVCDemoDBContextModelSnapshot.cs",
+              "ToolTip": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\Migrations\\MVCDemoDBContextModelSnapshot.cs",
+              "RelativeToolTip": "ASPNETMVCCRUD\\Migrations\\MVCDemoDBContextModelSnapshot.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:07:08.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ASPNETMVCCRUD\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ASPNETMVCCRUD\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:07:08.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\Views\\Employees\\Add.cshtml",
+              "RelativeDocumentMoniker": "ASPNETMVCCRUD\\Views\\Employees\\Add.cshtml",
+              "ToolTip": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\Views\\Employees\\Add.cshtml",
+              "RelativeToolTip": "ASPNETMVCCRUD\\Views\\Employees\\Add.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T15:07:08.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\Views\\Employees\\Index.cshtml",
+              "RelativeDocumentMoniker": "ASPNETMVCCRUD\\Views\\Employees\\Index.cshtml",
+              "ToolTip": "E:\\SMITA\\coding Practice For Interview\\ASP,NET CRUD Operation with Entity Franework\\ASPNETMVCCRUD\\ASPNETMVCCRUD\\Views\\Employees\\Index.cshtml",
+              "RelativeToolTip": "ASPNETMVCCRUD\\Views\\Employees\\Index.cshtml",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAAwAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T15:07:08.082Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

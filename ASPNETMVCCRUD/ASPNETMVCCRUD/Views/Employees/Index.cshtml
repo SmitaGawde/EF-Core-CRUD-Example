@@ -1,0 +1,32 @@
+﻿@model List<ASPNETMVCCRUD.Models.Domain.Employee>
+
+<h1>List of Employees </h1>
+<table class="table">
+    <thead>
+        <tr>
+            <th hidden ="hidden">Id</th>
+            <th>Employee Name</th>
+            <th>Email</th>
+            <th>Salary</th>
+            <th>Date of Birth</th>
+            <th>Department</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var emp in Model )
+        {
+            <tr>
+                <td hidden="hidden">@emp.id</td>
+                <td>@emp.Name</td>
+                <td>@emp.Email</td>
+                <td>@emp.Salary</td>
+                <td>@emp.DateOfBirth.ToString("dd-mmm-yyyy")</td>
+                <td>@emp.Department </td>
+                <td><a href="Employees/Edit/@emp.id">Edit</a> </td>
+            </tr>
+        }
+
+    </tbody>
+
+</table>
